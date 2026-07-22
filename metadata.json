@@ -1,0 +1,6 @@
+{
+  "name": "Thôn Sơn Thành - Xã Hồ Thầu",
+  "description": "Cổng thông tin văn hóa, kinh tế, du lịch Thôn Sơn Thành, Xã Hồ Thầu, Tỉnh Tuyên Quang",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
